@@ -11,7 +11,7 @@ public class CPF {
 
     public CPF(String cpf) {
             if(!validate(cpf)) {
-                throw new NullPointerException("CPF inválido!");
+                throw new IllegalArgumentException("CPF inválido!");
             }
             this.customerCPF = criptograForAES(cpf);
     }
